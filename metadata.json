@@ -1,0 +1,6 @@
+{
+  "name": "Aidat Takip",
+  "description": "Apartman aidat, gider, ek gelir, sakin listesi, çoklu yıl ve PDF/CSV rapor takip uygulaması",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
